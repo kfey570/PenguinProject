@@ -5,3 +5,4 @@ glimpse(penguin)
 model1<-lm(body_mass_g~flipper_length_mm,data=penguin)
 summary(model1)
 
+##comment
